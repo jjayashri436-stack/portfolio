@@ -4,7 +4,7 @@ A responsive React portfolio built with Vite, modern CSS, and Lucide icons.
 
 ## Run locally
 
-Install Node.js, then run:
+Install Node.js 22.13 or newer, then run:
 
 ```bash
 pnpm install
@@ -22,3 +22,11 @@ Open the local URL printed by Vite. To create a production build, run `pnpm buil
 - Add project cards when titles, descriptions, technologies, and links are ready. No projects or personal details have been made up.
 
 The contact links, certificate detail popups, mobile navigation, section links, and form fields are implemented in the app.
+
+## Original certificates
+
+The Certifications section serves the five uploaded, unmodified PDFs from `public/certificates/`. Vite copies these assets to `dist/certificates/` for deployment. Each certificate card opens an in-page PDF preview and links to the original PDF.
+
+## Deploy to Vercel
+
+Import this GitHub repository into Vercel and use the Vite defaults: build command `pnpm build`, output directory `dist`, and install command `pnpm install`. No server-side functions are required for the certificate files.
