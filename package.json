@@ -1,0 +1,10 @@
+{
+  "name": "jayashri-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": { "dev": "vite --host 0.0.0.0 --port 4173 --strictPort", "build": "vite build", "preview": "vite preview --host 0.0.0.0" },
+  "dependencies": { "@vitejs/plugin-react": "6.3.1", "vite": "8.4.2", "react": "19.3.1", "react-dom": "19.3.1", "lucide-react": "1.91.0" },
+  "devDependencies": {}
+}
